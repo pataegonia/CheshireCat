@@ -65,7 +65,7 @@ jobs:
           esac
       # ── lint·test: guardrail/을 건드렸을 때만. 앞 단계가 실패하면 뒤 단계는 돌지 않고 작업이 실패한다 ──
       - if: steps.diff.outputs.guardrail == 'true'
-        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
           version: "0.12.17"
           python-version: "3.12"
